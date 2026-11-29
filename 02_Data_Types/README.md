@@ -1,46 +1,39 @@
-# Chapter 02: Data Types in C
+# Chapter 02: Data Types
 
 ## Overview
-This chapter covers the fundamental data types in C programming and how different types of data are represented and stored in memory.
+This chapter covers the basic data types used in C programming.
 
 ## Topics Covered
-- Basic Data Types (`int`, `float`, `double`, `char`)
+- Basic Data Types
+- Integer, Floating-Point and Character Types
 - `sizeof` Operator
-- Integer Types (`short`, `long`, `long long`)
-- Signed and Unsigned Data Types
-- Data Type Ranges
 - Format Specifiers
-- Character and ASCII Values
-- Integer Overflow
-- Unsigned Integer Wraparound
+- Signed and Unsigned Types
+- Data Type Ranges
 - Floating-Point Precision
-- Integer Division
-- `limits.h` and `float.h`
-- `void`, `_Bool`, and `stdbool.h`
-- `size_t` and `%zu`
-- Character Handling using `ctype.h`
+- Character and ASCII Values
 
 ## Practice Problems
 
-### 01. Large Product
-**Problem:** Perform multiplication using suitable integer data types and understand the importance of choosing a data type that can store large results.
+### 01. Variable Basics
+**File:** `01_variable_basics.c`
 
-### 02. Total and Average
-**Problem:** Calculate the total and average of given values using appropriate integer and floating-point data types.
+### 02. Large Product
+**File:** `02_large_product.c`
 
-### 03. Character to ASCII
-**Problem:** Read a character and display its corresponding ASCII value.
+### 03. Total and Average
+**File:** `03_total_average.c`
 
-### 04. Floating-Point Precision
-**Problem:** Explore floating-point precision and understand why decimal calculations may not always produce exact results.
+### 04. Character to ASCII
+**File:** `04_character_to_ascii.c`
+
+### 05. Floating-Point Precision
+**File:** `05_floating_point_precision.c`
 
 ## What I Learned
-- Understanding the fundamental data types in C.
-- Checking memory size using the `sizeof` operator.
-- Understanding signed and unsigned integer ranges.
-- Choosing suitable data types for calculations.
-- Understanding integer overflow and unsigned wraparound.
-- Converting characters into their ASCII values.
-- Understanding floating-point precision limitations.
-- Using appropriate format specifiers.
-- Avoiding common data type-related mistakes.
+- Declaring and using variables in C.
+- Understanding different data types.
+- Using the `sizeof` operator.
+- Understanding signed and unsigned integer types.
+- Working with character values and ASCII codes.
+- Understanding floating-point precision.

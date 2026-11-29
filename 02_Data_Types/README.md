@@ -1,39 +1,57 @@
-# Chapter 02: Data Types
+# Chapter 02: Data Types in C
 
 ## Overview
-This chapter covers the basic data types used in C programming.
+
+This chapter covers the fundamental data types in C programming and how different types of data are represented and stored in memory.
 
 ## Topics Covered
-- Basic Data Types
-- Integer, Floating-Point and Character Types
+
+- Basic Data Types (`int`, `float`, `double`, `char`)
 - `sizeof` Operator
-- Format Specifiers
-- Signed and Unsigned Types
+- Integer Types (`short`, `long`, `long long`)
+- Signed and Unsigned Data Types
 - Data Type Ranges
-- Floating-Point Precision
+- Format Specifiers
 - Character and ASCII Values
+- Integer Overflow
+- Unsigned Integer Wraparound
+- Floating-Point Precision
+- Integer Division
+- `limits.h` and `float.h`
+- `void`, `_Bool`, and `stdbool.h`
+- `size_t` and `%zu`
+- Character Handling using `ctype.h`
 
 ## Practice Problems
 
 ### 01. Variable Basics
+
 **File:** `01_variable_basics.c`
 
 ### 02. Large Product
-**File:** `02_large_product.c`
+
+**Problem:** Perform multiplication using suitable integer data types and understand the importance of choosing a data type that can store large results.
 
 ### 03. Total and Average
-**File:** `03_total_average.c`
+
+**Problem:** Calculate the total and average of given values using appropriate integer and floating-point data types.
 
 ### 04. Character to ASCII
-**File:** `04_character_to_ascii.c`
+
+**Problem:** Read a character and display its corresponding ASCII value.
 
 ### 05. Floating-Point Precision
-**File:** `05_floating_point_precision.c`
+
+**Problem:** Explore floating-point precision and understand why decimal calculations may not always produce exact results.
 
 ## What I Learned
-- Declaring and using variables in C.
-- Understanding different data types.
-- Using the `sizeof` operator.
-- Understanding signed and unsigned integer types.
-- Working with character values and ASCII codes.
-- Understanding floating-point precision.
+
+- Understanding the fundamental data types in C.
+- Checking memory size using the `sizeof` operator.
+- Understanding signed and unsigned integer ranges.
+- Choosing suitable data types for calculations.
+- Understanding integer overflow and unsigned wraparound.
+- Converting characters into their ASCII values.
+- Understanding floating-point precision limitations.
+- Using appropriate format specifiers.
+- Avoiding common data type-related mistakes.

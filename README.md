@@ -20,8 +20,8 @@ My goals are to:
 | 02 | Data Types | Completed |
 | 03 | Type Conversion | Completed |
 | 04 | Input / Output | Completed |
-| 05 | Decision Making | In Progress  |
-| 06 | Loops | Not Started |
+| 05 | Decision Making | Completed |
+| 06 | Loops | In Progress |
 | 07 | Arrays | Not Started |
 | 08 | Strings | Not Started |
 | 09 | Functions | Not Started |

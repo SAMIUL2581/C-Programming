@@ -21,8 +21,8 @@ My goals are to:
 | 03 | Type Conversion | Completed |
 | 04 | Input / Output | Completed |
 | 05 | Decision Making | Completed |
-| 06 | Loops | In Progress |
-| 07 | Arrays | Not Started |
+| 06 | Loops | Completed |
+| 07 | Arrays | In Progress |
 | 08 | Strings | Not Started |
 | 09 | Functions | Not Started |
 | 10 | Pointers | Not Started |
